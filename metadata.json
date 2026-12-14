@@ -1,0 +1,6 @@
+{
+  "name": "SA LIKOD NG TABING",
+  "description": "An interactive historical storytelling experience, branching character dialogue theater with voice acting, and archival analytics dashboard exploring Andrés Bonifacio and the Philippine Revolution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
